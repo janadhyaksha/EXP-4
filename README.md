@@ -1,4 +1,4 @@
-<img width="1162" height="722" alt="Half wave rectifier without filter – waveform1" src="https://github.com/user-attachments/assets/bf6c3fbe-4826-40b3-acde-b6390f811f79" /># EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
+# EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
 | **Name:** |JANADHYAKSHA G | **Reg. No.:** |26003462|
 |---|---|---|---|
